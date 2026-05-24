@@ -8,11 +8,6 @@
 
 This project applies supervised machine learning to the classic Titanic dataset to predict whether a passenger survived the disaster. The focus is on thorough data preprocessing, meaningful feature engineering, and comparing two classification models with clear visual insights.
 
-**Key Results:**
-| Model | Test Accuracy |
-|---|---|
-| Logistic Regression | **81%** |
-| Decision Tree | **79%** |
 
 **Top survival predictors identified:** Passenger class (`Pclass`), gender (`Sex_male`), and extracted title (`Title_Mr`, `Title_Mrs`)
 
@@ -24,7 +19,7 @@ This project applies supervised machine learning to the classic Titanic dataset 
 titanic-survival-prediction/
 │
 ├── data/
-│   └── train.csv               ← Download from Kaggle (link below)
+│   └── train.csv              
 │
 ├── outputs/
 │   ├── 01_eda_survival.png
@@ -32,22 +27,10 @@ titanic-survival-prediction/
 │   ├── 03_feature_importance.png
 │   └── 04_model_comparison.png
 │
-├── titanic_analysis.py         ← Main script
+├── titanic_analysis.py       
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## 🔧 Feature Engineering
-
-| Feature | Description |
-|---|---|
-| `Title` | Extracted from passenger name (Mr, Mrs, Miss, Master, Other) |
-| `FamilySize` | `SibSp + Parch + 1` |
-| `IsAlone` | 1 if travelling alone, else 0 |
-| One-hot encoding | Applied to `Sex`, `Embarked`, `Title` |
-| Age imputation | Filled with median age per title group |
 
 ---
 
